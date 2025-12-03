@@ -18,6 +18,9 @@ public class Student {
 
     private int age;
 
+    private int height;
+
+
     Student(){
 
     };
@@ -60,5 +63,13 @@ public class Student {
 
     public void setAge(int age) {
         this.age = age;
+    }
+
+    public int getHeight() {
+        return height;
+    }
+
+    public void setHeight(int height) {
+        this.height = height;
     }
 }

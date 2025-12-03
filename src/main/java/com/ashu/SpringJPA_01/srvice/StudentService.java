@@ -69,4 +69,12 @@ public class StudentService {
         return student;
     }
 
+    public  Student getStudentHeight(Integer height){
+        if (height==null){
+            System.out.println("Not found");
+        }
+
+ 
+
+    }
 }
